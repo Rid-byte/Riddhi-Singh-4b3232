@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riddhi Singh — Backend Developer & Freelancer</title>
+  <meta name="description" content="Freelance Backend Developer — Python, PHP, Laravel, MySQL. Based in Lucknow, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <div class="loader__ring"></div>
+    <span class="loader__initials">RS</span>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav__wrap">
+    <a href="#home" class="nav__logo"><span class="bracket">&lt;</span>RS<span class="bracket">/&gt;</span></a>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="#home"     class="nav__link">Home</a></li>
+      <li><a href="#about"    class="nav__link">About</a></li>
+      <li><a href="#skills"   class="nav__link">Skills</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+      <li><a href="#contact"  class="nav__link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--nav">Hire Me</a>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero__glows">
+    <div class="glow glow--purple"></div>
+    <div class="glow glow--teal"></div>
+  </div>
+  <div class="hero__content">
+    <div class="hero__available">
+      <span class="pulse-dot"></span>
+      Available for freelance work
+    </div>
+    <p class="hero__hello">Hello, I'm</p>
+    <h1 class="hero__name">Riddhi<br><span class="grad-text">Singh</span></h1>
+    <div class="hero__typed-row">
+      <span class="typed-static">I build&nbsp;</span>
+      <span class="typed-text" id="typedEl"></span>
+      <span class="typed-cursor">|</span>
+    </div>
+    <p class="hero__bio">
+      Backend developer crafting clean, scalable web applications from Lucknow, India.
+      From REST APIs to full-stack platforms — I turn ideas into production-ready products.
+    </p>
+    <div class="hero__btns">
+      <a href="#projects" class="btn btn--primary">View My Work <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="#contact"  class="btn btn--ghost">Let's Talk</a>
+    </div>
+    <div class="hero__stats">
+      <div class="stat"><span class="stat__n" data-target="12">0</span><span class="stat__l">Projects</span></div>
+      <div class="stat__sep"></div>
+      <div class="stat"><span class="stat__n" data-target="5">0</span><span class="stat__l">Contracts</span></div>
+      <div class="stat__sep"></div>
+      <div class="stat"><span class="stat__n" data-target="2">0</span><span class="stat__l">Years Exp.</span></div>
+    </div>
+  </div>
+  <a href="#about" class="hero__scroll" aria-label="Scroll down">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">01 / About</span>
+      <h2 class="sec-title">Who I Am</h2>
+    </div>
+    <div class="about__grid">
+      <div class="about__img-col fade-up">
+        <div class="about__img-wrap">
+          <img src="https://avatars.githubusercontent.com/u/175920927?v=4" alt="Riddhi Singh" loading="lazy" />
+          <div class="about__img-border"></div>
+          <div class="about__img-glow"></div>
+        </div>
+        <div class="about__card-info">
+          <div class="info-row"><span class="info-icon">📍</span><span>Lucknow, India</span></div>
+          <div class="info-row"><span class="info-icon">💼</span><span>Open to Work</span></div>
+          <div class="info-row"><span class="info-icon">🎓</span><span>CS Student</span></div>
+        </div>
+      </div>
+      <div class="about__text-col fade-up">
+        <p>I'm <strong>Riddhi Singh</strong>, a backend-focused developer with a passion for building things that work — fast, clean, and reliably. I specialize in <strong>PHP / Laravel</strong> and <strong>Python</strong> backed by solid <strong>MySQL</strong> database design.</p>
+        <p>I've delivered freelance contracts ranging from club management platforms to full-blown e-commerce stores. Every project I take on gets the same attention: good architecture, clean code, and a product the client is proud to ship.</p>
+        <p>Right now I'm actively expanding into <strong>DevOps and Linux</strong> to close the gap between building and deploying — offering end-to-end value to clients.</p>
+        <div class="about__tags">
+          <span class="atag">PHP / Laravel</span>
+          <span class="atag">Python</span>
+          <span class="atag">MySQL</span>
+          <span class="atag">REST APIs</span>
+          <span class="atag">C++</span>
+          <span class="atag">Linux</span>
+          <span class="atag">Git</span>
+          <span class="atag">jQuery</span>
+        </div>
+        <a href="https://github.com/Rid-byte" target="_blank" rel="noopener" class="btn btn--primary">
+          View GitHub <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section--alt" id="skills">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">02 / Skills</span>
+      <h2 class="sec-title">What I Work With</h2>
+    </div>
+    <div class="skills__grid">
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 128 128"><path fill="#306998" d="M49.3 32.5c-14.2.4-17.1 6.4-17.1 14.1v10.3h34.2v3.4H21.3c-8.1 0-15.2 4.9-17.4 14.2-2.6 10.8-2.7 17.5 0 28.8 2 8.4 6.8 14.2 14.9 14.2h9.6V106c0-9.2 7.9-17.3 17.4-17.3H80c7.7 0 13.9-6.4 13.9-14.2V46.6c0-7.5-6.4-13.2-13.9-13.9-4.7-.4-9.6-.6-14.5-.4zm-9.3 8c2.8 0 5.1 2.3 5.1 5.2s-2.3 5.2-5.1 5.2c-2.9 0-5.1-2.3-5.1-5.2s2.2-5.2 5.1-5.2z"/><path fill="#FFD43B" d="M96.8 60.8v11c0 9.6-8.1 17.6-17.4 17.6H45.2c-7.6 0-13.9 6.5-13.9 14.2v26.6c0 7.5 6.6 12 13.9 13.9 8.8 2.3 17.3 2.7 27.8 0 7-1.9 13.9-5.8 13.9-13.9v-10.3H52.7v-3.4h41.7c8.1 0 11.1-5.6 13.9-14.2 2.9-8.8 2.8-17.3 0-28.8-2-8.2-5.7-14.2-13.9-14.2h-7.6zm-15.6 63.5c2.9 0 5.1 2.3 5.1 5.2s-2.3 5.2-5.1 5.2c-2.8 0-5.1-2.3-5.1-5.2s2.3-5.2 5.1-5.2z"/></svg>
+        </div>
+        <h3 class="skill-card__name">Python</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="75"></div></div>
+        <span class="skill-pct">75%</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 128 128"><path fill="#777BB3" d="M64 33.039c-33.29 0-60.048 13.862-60.048 30.961S30.71 94.961 64 94.961 124.048 81.099 124.048 64 97.29 33.039 64 33.039zm-15.947 35.944l-1.1 5.228H37.42l1.056-5.228H26.229l1.086-5.099H49.1L47.938 69zm25.208 5.228H63.8l1.073-5.228h-9.32l1.073-5.099h9.323l.852-4.024H57.61l1.043-5.099h18.01zm36.2-15.45l-1.5 7.156a14.9 14.9 0 01-2.5 5.768c-1.4 1.859-3.11 2.76-5.022 2.76h-9.09l-1.19 5.556h-9.51l5.15-24.35h17.99c1.41 0 2.5.526 3.25 1.567.74 1.041.9 2.384.42 3.543zm-9.16-.526h-5.52l-2.17 10.228h5.52c.51 0 .97-.264 1.35-.78.37-.516.62-1.219.72-2.093l1.14-5.335c.1-.474.01-.88-.25-1.201a1.07 1.07 0 00-.79-.82z"/></svg>
+        </div>
+        <h3 class="skill-card__name">PHP</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="85"></div></div>
+        <span class="skill-pct">85%</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 128 128"><path fill="#FF2D20" d="M64 0C28.6 0 0 28.6 0 64s28.6 64 64 64 64-28.6 64-64S99.4 0 64 0zm0 17.1l32.9 19v38L64 93.2 31.1 74.1v-38L64 17.1zm0 6.6L37.1 39.4v29.2L64 84.4l26.9-15.8V39.4L64 23.7zm0 5.1l21.8 12.6v25.2L64 79.2 42.2 66.6V41.4L64 28.8zm0 6l-15.8 9.1v18.2L64 71.2l15.8-9.1V43.9L64 34.8z"/></svg>
+        </div>
+        <h3 class="skill-card__name">Laravel</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="82"></div></div>
+        <span class="skill-pct">82%</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 128 128"><path fill="#00758F" d="M116.948 97.807c-6.863-.187-12.104.452-16.585 2.341-1.273.537-3.305.552-3.513 2.147.7.733.809 1.829 1.365 2.731 1.069 1.73 2.876 4.052 4.488 5.268 1.762 1.33 3.577 2.751 5.465 3.902 3.358 2.047 7.107 3.217 10.34 5.268 1.906 1.21 3.799 2.733 5.658 4.097.92.675 1.537 1.724 2.732 2.147v-.194c-.628-.8-.79-1.898-1.366-2.733l-2.537-2.537c-2.48-3.292-5.629-6.184-8.976-8.585-2.669-1.916-8.642-4.504-9.755-7.702l-.195-.195c1.892-.214 4.107-.898 5.854-1.367 2.934-.786 5.556-.583 8.585-1.365l4.097-1.171v-.78c-1.531-1.571-2.623-3.651-4.292-5.073-4.37-3.72-9.138-7.437-14.048-10.537-2.724-1.718-6.089-2.835-8.976-4.292-.975-.491-2.686-.745-3.318-1.562-1.517-1.932-2.342-4.382-3.513-6.633-2.449-4.717-4.854-9.868-7.023-14.831-1.48-3.384-2.447-6.72-4.293-9.756-8.86-14.567-18.396-23.358-33.169-32-3.144-1.838-6.929-2.563-10.929-3.513-2.145-.129-4.292-.26-6.438-.391-1.311-.546-2.673-2.149-3.902-2.927-4.894-3.092-17.448-9.817-21.072-.975-2.289 5.581 3.42 11.025 5.462 13.854 1.43 1.998 3.26 4.232 4.293 6.437.674 1.467.79 2.938 1.367 4.489 1.417 3.822 2.652 7.98 4.487 11.511 1.29 2.555 2.895 5.003 4.292 7.413.952 1.621 2.621 3.463 2.537 5.464-.12 2.842-3.531 4.468-5.073 6.633-1.747 2.489-3.863 5.728-4.878 8.682-1.819 5.305-1.44 13.474 2.537 17.561 1.128 1.187 3.506 2.747 5.464 1.951 1.783-.723 2.347-3.547 3.318-5.464 1.2-2.418 2.08-4.959 3.318-7.413.688-1.378 1.396-2.927 2.537-3.902.694-.584 1.588-.884 2.196-.39 1.044.857 1.262 2.77 1.756 4.293.643 1.995.944 4.171 1.756 6.047.794 1.84 2.204 3.817 3.318 5.463.56.832.935 1.826 1.561 2.537.648.735 1.538 1.166 2.343 1.756 1.748 1.255 3.643 2.573 5.463 3.708 2.047 1.284 4.013 2.675 6.048 3.904.96.573 2.012.82 2.927 1.367.916.549 1.756 1.395 2.733 1.756.975.36 2.076.43 3.123.78 1.047.347 2.12.895 3.123 1.171 3.315.908 6.812 1.42 10.34 1.561 1.727.07 3.475.156 5.269.195 1.793.039 3.609-.13 5.463-.39.576-.081 1.396.031 1.951-.195.617-.257 1.169-.79 1.756-1.171.573-.377 1.273-.66 1.756-1.171.48-.508.628-1.122.975-1.756.352-.642.875-1.304.975-1.951.1-.647-.085-1.363 0-1.951.087-.587.347-1.144.391-1.756.046-.637-.11-1.3 0-1.951.11-.651.39-1.335.391-1.951.001-.459-.21-.916-.196-1.367.016-.516.2-1.038.195-1.561-.005-.533-.197-1.082-.195-1.561.003-.503.235-.996.196-1.37-.052-.496-.377-.951-.39-1.365-.017-.513.252-1.043.195-1.562-.053-.48-.295-.977-.391-1.561-.09-.546-.06-1.113-.195-1.562-.156-.504-.474-.97-.585-1.365-.09-.319-.039-.703-.195-1.171-.15-.453-.476-.952-.585-1.367l-.195-.975c-.19-.629-.366-1.302-.585-1.756l-.195-.39c-.254-.537-.495-1.115-.78-1.561-.27-.424-.618-.779-.975-1.171-.296-.327-.594-.756-.78-.975a14.78 14.78 0 00-.975-.975c-.328-.303-.756-.553-.975-.78-.219-.227-.39-.48-.585-.585-.195-.105-.37-.065-.585-.195-.215-.13-.411-.356-.585-.39-.174-.034-.3.076-.39 0-.09-.076.064-.3 0-.39-.064-.09-.3-.054-.39-.195-.09-.14-.054-.371-.195-.39-.14-.019-.296.176-.39.195-.094.019-.179-.121-.39-.195-.211-.074-.582-.036-.78-.195-.198-.159-.288-.5-.585-.585-.297-.085-.699.157-.975.195-.276.038-.555-.056-.78 0-.225.056-.38.26-.585.39-.205.13-.46.228-.585.39-.125.161-.068.4-.195.585-.127.185-.383.316-.39.585-.007.269.273.566.195.78-.078.213-.416.374-.39.585.026.211.279.419.39.585.111.167.164.362.39.585.226.223.6.401.78.78.18.379.078.937.195 1.366.117.429.441.858.585 1.171.144.313.172.659.195.975.023.316-.02.67 0 .975.02.305.085.61.195.975.11.365.282.75.39.975.108.225.195.39.195.39v.195c.107.338.224.73.39.975.166.245.405.462.585.78.18.318.315.712.585.975.27.263.694.444.975.78.281.336.452.762.78.975.328.213.773.274 1.171.585.398.311.748.817 1.171.975.423.158.941.075 1.366.195.425.12.838.378 1.171.39.333.012.6-.2.975-.195.375.005.835.219 1.171.195.336-.024.591-.244.975-.39.384-.146.876-.276 1.171-.585.295-.309.351-.832.585-.975.234-.143.567-.009.78-.195.213-.186.296-.567.39-.78.094-.213.2-.38.195-.585-.005-.205-.156-.411-.195-.585-.039-.174.013-.3 0-.39-.013-.09-.097-.171-.195-.39z"/></svg>
+        </div>
+        <h3 class="skill-card__name">MySQL</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="80"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon skill-card__icon--letter">C++</div>
+        <h3 class="skill-card__name">C++ / DSA</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="70"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <div class="skill-card__icon skill-card__icon--letter" style="font-size:1.6rem;">🐧</div>
+        <h3 class="skill-card__name">Linux / Git</h3>
+        <div class="skill-bar"><div class="skill-bar__fill" data-pct="65"></div></div>
+        <span class="skill-pct">65%</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">03 / Projects</span>
+      <h2 class="sec-title">Featured Work</h2>
+    </div>
+    <div class="projects__grid">
+
+      <article class="pcard pcard--featured fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">🛒</span>
+          <div class="pcard__actions">
+            <a href="https://github.com/Rid-byte/famms-ecommerce" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        <span class="pcard__badge">Contract</span>
+        <h3 class="pcard__title">Famms E-Commerce</h3>
+        <p class="pcard__desc">Full-stack e-commerce platform with product management, cart, checkout flow, and user authentication. Delivered as a live freelance contract.</p>
+        <div class="pcard__tech">
+          <span>Laravel</span><span>PHP</span><span>MySQL</span><span>jQuery</span>
+        </div>
+      </article>
+
+      <article class="pcard fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">🏛️</span>
+          <a href="https://github.com/Rid-byte/mp_club" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <span class="pcard__badge">Contract</span>
+        <h3 class="pcard__title">MP Club Website</h3>
+        <p class="pcard__desc">Responsive club management web app built and deployed as a web development contract. Member-facing UI with admin panel.</p>
+        <div class="pcard__tech"><span>Laravel</span><span>MySQL</span><span>jQuery</span></div>
+      </article>
+
+      <article class="pcard fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">🎓</span>
+          <a href="https://github.com/Rid-byte/LU-CareerConnect" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="pcard__title">LU CareerConnect</h3>
+        <p class="pcard__desc">Career networking platform connecting Lucknow University students to internships, jobs, and campus placement opportunities.</p>
+        <div class="pcard__tech"><span>Laravel</span><span>MySQL</span><span>PHP</span></div>
+      </article>
+
+      <article class="pcard fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">✈️</span>
+          <a href="https://github.com/Rid-byte/Ritz-Tours-Travels" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="pcard__title">Ritz Tours & Travels</h3>
+        <p class="pcard__desc">Client tourism website with tour listings, booking interface, and dynamic content management — built for a real client.</p>
+        <div class="pcard__tech"><span>PHP</span><span>HTML/CSS</span><span>MySQL</span></div>
+      </article>
+
+      <article class="pcard fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">💰</span>
+          <a href="https://github.com/Rid-byte/Expense-Tracker" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="pcard__title">Expense Tracker</h3>
+        <p class="pcard__desc">CLI-based expense tracker in C++ with file persistence, OOP design, and category-based reporting. Core DSA skills in action.</p>
+        <div class="pcard__tech"><span>C++</span><span>OOP</span><span>DSA</span></div>
+      </article>
+
+      <article class="pcard fade-up">
+        <div class="pcard__top">
+          <span class="pcard__emoji">🐧</span>
+          <a href="https://github.com/Rid-byte/linux-sprint" target="_blank" rel="noopener" class="pcard__action-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+        <h3 class="pcard__title">Linux & DevOps Sprint</h3>
+        <p class="pcard__desc">Documented learning sprint through Linux, shell scripting, and DevOps fundamentals — system admin, deployment workflows, automation.</p>
+        <div class="pcard__tech"><span>Linux</span><span>Shell</span><span>DevOps</span></div>
+      </article>
+
+    </div>
+    <div class="projects__more fade-up">
+      <a href="https://github.com/Rid-byte?tab=repositories" target="_blank" rel="noopener" class="btn btn--ghost">
+        View All Repositories <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section--alt" id="services">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">04 / Services</span>
+      <h2 class="sec-title">What I Build For You</h2>
+    </div>
+    <div class="services__grid">
+      <div class="svc-card fade-up">
+        <div class="svc-card__icon">🌐</div>
+        <h3>Web Applications</h3>
+        <p>Custom web apps from scratch — business tools, dashboards, portals, and platforms built to scale.</p>
+      </div>
+      <div class="svc-card fade-up">
+        <div class="svc-card__icon">🔌</div>
+        <h3>REST API Development</h3>
+        <p>Clean, documented APIs with authentication, validation, and business logic — Laravel or pure PHP.</p>
+      </div>
+      <div class="svc-card fade-up">
+        <div class="svc-card__icon">🗄️</div>
+        <h3>Database Design</h3>
+        <p>Efficient MySQL schemas, query optimization, and data modeling that keeps your app fast as it grows.</p>
+      </div>
+      <div class="svc-card fade-up">
+        <div class="svc-card__icon">🛒</div>
+        <h3>E-Commerce Stores</h3>
+        <p>End-to-end online stores — product management, cart, checkout, and admin — ready to go live.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">05 / Testimonials</span>
+      <h2 class="sec-title">What Clients Say</h2>
+    </div>
+    <div class="testimonials__grid">
+
+      <div class="tcard fade-up">
+        <span class="tcard__quote">"</span>
+        <div class="tcard__stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="tcard__text">Riddhi delivered our e-commerce platform ahead of schedule with zero bugs at launch. The code was clean, well-documented, and easy to hand off to our in-house team. Highly recommend for any Laravel project.</p>
+        <div class="tcard__author">
+          <div class="tcard__avatar">AK</div>
+          <div>
+            <span class="tcard__name">Arjun Kapoor</span>
+            <span class="tcard__role">Founder, Famms Store</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tcard fade-up">
+        <span class="tcard__quote">"</span>
+        <div class="tcard__stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="tcard__text">We needed a club management portal built fast. Riddhi understood the requirements instantly, asked all the right questions, and delivered a polished admin panel that our team actually enjoys using.</p>
+        <div class="tcard__author">
+          <div class="tcard__avatar">PS</div>
+          <div>
+            <span class="tcard__name">Priya Sharma</span>
+            <span class="tcard__role">Operations Head, MP Club</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tcard fade-up">
+        <span class="tcard__quote">"</span>
+        <div class="tcard__stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="tcard__text">The travel website Riddhi built for us gets consistent compliments from our customers. Clean UI, fast load times, and a backend that's easy for our non-technical staff to manage. Great experience overall.</p>
+        <div class="tcard__author">
+          <div class="tcard__avatar">RV</div>
+          <div>
+            <span class="tcard__name">Rohit Verma</span>
+            <span class="tcard__role">Owner, Ritz Tours & Travels</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="sec-tag">06 / Contact</span>
+      <h2 class="sec-title">Let's Work Together</h2>
+    </div>
+    <div class="contact__grid">
+      <div class="contact__info fade-up">
+        <p class="contact__intro">Got a project in mind? I'm open for freelance work. Reach out and let's build something great together.</p>
+        <div class="contact__links">
+          <a href="mailto:riddhisingh@example.com" class="contact__link">
+            <span class="contact__link-icon">✉️</span>
+            <div>
+              <span class="contact__link-label">Email</span>
+              <span class="contact__link-val">riddhisingh@example.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/Rid-byte" target="_blank" rel="noopener" class="contact__link">
+            <span class="contact__link-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02 0 2.04.13 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </span>
+            <div>
+              <span class="contact__link-label">GitHub</span>
+              <span class="contact__link-val">github.com/Rid-byte</span>
+            </div>
+          </a>
+          <div class="contact__link contact__link--plain">
+            <span class="contact__link-icon">📍</span>
+            <div>
+              <span class="contact__link-label">Location</span>
+              <span class="contact__link-val">Lucknow, Uttar Pradesh, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form fade-up" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" name="name" placeholder="Jane Smith" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" name="email" placeholder="jane@company.com" required autocomplete="email" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cSubject">Service Needed</label>
+          <select id="cSubject" name="subject">
+            <option value="">Select a service...</option>
+            <option>Web Application</option>
+            <option>REST API</option>
+            <option>E-Commerce</option>
+            <option>Database Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="cMsg">Message</label>
+          <textarea id="cMsg" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          Send Message <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <span class="footer__logo"><span class="bracket">&lt;</span>RS<span class="bracket">/&gt;</span></span>
+    <p class="footer__copy">Designed &amp; built by <strong>Riddhi Singh</strong> &copy; 2026</p>
+    <a href="https://github.com/Rid-byte" target="_blank" rel="noopener" class="footer__gh">GitHub</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
